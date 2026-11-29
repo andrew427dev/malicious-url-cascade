@@ -1,6 +1,6 @@
 ## What changed?
 
-Identify the affected experiment (A, B or both) and explain why the change is needed.
+Identify the affected study or artifact and explain why the change is needed. For experiment results, name the version and split so the final study can be distinguished from the archived runs.
 
 ## How was it verified?
 

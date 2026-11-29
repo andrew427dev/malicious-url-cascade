@@ -1,5 +1,7 @@
 # Reproducing the experiments
 
+**Archive · Experiment A/B.** These instructions reproduce the earlier experiments. For the final study, use the [v1 training guide](../experiments/upstream_partition/README.md), [v2 analysis guide](../experiments/final_report_v2/README.md) or [v3-3 primary result check](../evidence/final-report-v3-3/README.md).
+
 ## Source code and data
 
 Experiment A uses the GRU, numeric branch and preprocessing from Munna Ram's `URL_CLASSIFIER` at commit `835bd5e1710531407c0b5ca09da3d7c3de8d1bbc`. The runner retrieves three Python modules and checks their SHA-256 digests. [Pinned upstream source](https://github.com/munna0912/URL_CLASSIFIER/tree/835bd5e1710531407c0b5ca09da3d7c3de8d1bbc) · [Source and asset specification](../configs/upstream.json)
