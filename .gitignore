@@ -19,6 +19,7 @@ checkpoints/
 *.joblib
 *.zip
 *.csv
+!/evidence/final-report-v3-3/primary-metrics.csv
 *.jsonl
 *.key
 *.pem
